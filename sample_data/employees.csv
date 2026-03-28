@@ -1,0 +1,11 @@
+employee_id,name,department,salary,hire_date,full_time
+E001,John Smith,Engineering,85000,2021-06-15,True
+E002,Sarah Lee,Marketing,62000,2022-01-10,True
+E003,David Kim,Sales,58000,2020-09-23,False
+E004,Emily Davis,Engineering,91000,2019-03-01,True
+E005,Michael Brown,HR,54000,2023-07-12,True
+E006,Jessica Wilson,Sales,60000,2021-11-30,False
+E007,Daniel Garcia,Marketing,67000,2020-05-20,True
+E008,Amanda Martinez,Engineering,95000,2018-08-14,True
+E009,Chris Thompson,HR,52000,2022-04-18,True
+E010,Olivia Anderson,Sales,61000,2019-12-05,False

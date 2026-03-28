@@ -1,0 +1,9 @@
+order_id,customer,product,price,order_date,region
+5001,John Doe,Wireless Mouse,25,03/15/2026,East
+5002,Jane Smith,Laptop,1200,2026-03-16,West
+5003,Bob Johnson,Desk,300,03-17-2026,Central
+5004,Alice Brown,Keyboard,75,2026/03/18,East
+5005,Charlie Davis,Monitor,300,March 19 2026,West
+5006,Eve Wilson,Headphones,150,2026-03-20,Central
+5007,Liam Garcia,Webcam,85,03/21/2026,East
+5008,Noah Martinez,Office Chair,200,2026-03-22,West

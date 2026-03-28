@@ -1,0 +1,21 @@
+order_id,product,category,price,quantity,region,sales_rep
+1001,Laptop,Electronics,1200,2,East,Alex
+1002,Mouse,Accessories,25,5,West,Jordan
+1003,Desk Chair,Furniture,180,1,Central,Sam
+1004,Monitor,Electronics,300,2,East,Chris
+1005,Keyboard,Accessories,75,3,West,Alex
+1006,Standing Desk,Furniture,450,1,Central,Jordan
+1007,Headphones,Electronics,150,4,East,Sam
+1008,Webcam,Electronics,85,2,West,Chris
+1009,Office Lamp,Furniture,60,3,Central,Alex
+1010,USB Hub,Accessories,40,6,East,Jordan
+1011,Laptop Stand,Accessories,55,4,West,Alex
+1012,Tablet,Electronics,600,3,East,Sam
+1013,Printer,Furniture,200,2,Central,Chris
+1014,Smartphone,Electronics,900,5,West,Jordan
+1015,Desk,Furniture,350,1,Central,Alex
+1016,Router,Electronics,120,6,East,Chris
+1017,Mouse Pad,Accessories,15,10,West,Sam
+1018,Bookshelf,Furniture,220,2,Central,Jordan
+1019,Monitor Stand,Accessories,45,3,East,Alex
+1020,Mechanical Keyboard,Accessories,150,4,West,Chris
